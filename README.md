@@ -1,8 +1,24 @@
-# Zumi - Desktop Buddy and Autonomous PC Agent
+<div align="center">
 
-[![Windows 10/11](https://img.shields.io/badge/Windows-10%2F11-0078D6?logo=windows&logoColor=white)](#requirements)
-[![Electron](https://img.shields.io/badge/Electron-desktop-47848F?logo=electron&logoColor=white)](#install-and-run)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
+<img src="https://github.com/arpitsingh404.png?size=200" width="110" alt="Arpit Singh" />
+
+# 🎙️ Zumi — Desktop Buddy AI
+
+### A tiny Windows buddy that actually operates your PC — voice, 38 actions, local memory
+
+[![Language](https://img.shields.io/github/languages/top/arpitsingh404/zumi-desktop-buddy-ai?style=for-the-badge&color=6C4EF6)](https://github.com/arpitsingh404/zumi-desktop-buddy-ai)
+[![Stars](https://img.shields.io/github/stars/arpitsingh404/zumi-desktop-buddy-ai?style=for-the-badge&color=FF2D87&logo=github)](https://github.com/arpitsingh404/zumi-desktop-buddy-ai/stargazers)
+[![Last Commit](https://img.shields.io/github/last-commit/arpitsingh404/zumi-desktop-buddy-ai?style=for-the-badge&color=22D3EE)](https://github.com/arpitsingh404/zumi-desktop-buddy-ai/commits)
+[![License](https://img.shields.io/github/license/arpitsingh404/zumi-desktop-buddy-ai?style=for-the-badge&color=22C55E)](LICENSE)
+
+[![Website](https://img.shields.io/badge/Website-insafelabs.in-6C4EF6?style=flat-square&logo=googlechrome&logoColor=white)](https://insafelabs.in)
+[![Author](https://img.shields.io/badge/Author-Arpit%20Singh-0F172A?style=flat-square&logo=github)](https://github.com/arpitsingh404)
+
+</div>
+
+---
+
+## 📖 Overview
 
 <p align="center">
   <img src="screenshots/zumi-mascot.png" alt="Zumi, a small green rabbit companion character" width="200">
@@ -497,3 +513,20 @@ Free to use, modify and redistribute, provided the copyright notice is kept.
 
 - GitHub: [@arpitsingh404](https://github.com/arpitsingh404)
 - Repository: [zumi-desktop-buddy-ai](https://github.com/arpitsingh404/zumi-desktop-buddy-ai)
+
+---
+
+<div align="center">
+
+### Built by [Arpit Singh](https://github.com/arpitsingh404)
+
+Security researcher & local-first AI builder · Building [InSafeLabs](https://insafelabs.in)
+
+[![GitHub](https://img.shields.io/badge/GitHub-arpitsingh404-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arpitsingh404)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arpit-singh-168a7b2a1)
+[![Email](https://img.shields.io/badge/Email-Proton-FF2D87?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:arpitsingh404@proton.me)
+[![Website](https://img.shields.io/badge/Website-insafelabs.in-6C4EF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://insafelabs.in)
+
+<sub>⭐ Star this repo if you find it useful · Keep the data local.</sub>
+
+</div>
