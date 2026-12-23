@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://github.com/arpitsingh404.png?size=200" width="110" alt="Arpit Singh" />
-
 # 🎙️ Zumi — Desktop Buddy AI
 
 ### A tiny Windows buddy that actually operates your PC — voice, 38 actions, local memory
